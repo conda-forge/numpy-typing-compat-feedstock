@@ -1,10 +1,10 @@
 zip_keys:
 - [numpy_target, numpy_min, numpy_cap, python_min, source_hash]
 
-numpy_target: [2.6,      2.5,  2.4,  2.3,  2.2,  2.1,  2.0]
-numpy_min:    [2.6.0rc1, 2.5,  2.4,  2.3,  2.2,  2.1,  2.0]
-numpy_cap:    [2.7,      2.6,  2.5,  2.4,  2.3,  2.2,  2.1]
-python_min:   [3.12,     3.12, 3.11, 3.11, 3.10, 3.10, 3.10]
+numpy_target: [2.6,      2.5,      2.4,      2.3,      2.2,      2.1,      2.0]
+numpy_min:    [2.6.0rc1, 2.5,      2.4,      2.3,      2.2,      2.1,      2.0]
+numpy_cap:    [2.7.0a0,  2.6.0a0,  2.5.0a0,  2.4.0a0,  2.3.0a0,  2.2.0a0,  2.1.0a0]
+python_min:   [3.12,     3.12,     3.11,     3.11,     3.10,     3.10,     3.10]
 source_hash:
 - 15754316c586ff6679d02f0ce9e2463aa6abcf5f9882084a8fe20d5b2f5ca6ce  # 2.6
 - f9d55e8a49c379beed886cd653300a140bd6f65d536ef2d72faba24fdaa6c966  # 2.5
