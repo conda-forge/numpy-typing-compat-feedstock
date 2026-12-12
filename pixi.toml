@@ -5,78 +5,104 @@
 
 [workspace]
 name = "numpy-typing-compat-feedstock"
-version = "2026.6.14"  # conda-smithy version used to generate this file
+version = "2026.12.2"  # conda-smithy version used to generate this file
 description = "Pixi configuration for conda-forge/numpy-typing-compat-feedstock"
 authors = ["@conda-forge/numpy-typing-compat"]
 channels = ["conda-forge"]
 platforms = ["linux-64", "osx-64", "win-64"]
 requires-pixi = ">=0.59.0"
 
-[dependencies]
-conda-build = ">=26.3"
-conda-forge-ci-setup = "4.*"
-rattler-build = "*"
-
-[tasks.inspect-all]
-cmd = "inspect_artifacts --all-packages"
-description = "List contents of all packages found in rattler-build build directory."
-[tasks.build]
-cmd = "rattler-build build --recipe recipe"
-description = "Build numpy-typing-compat-feedstock directly (without setup scripts), no particular variant specified"
-[tasks."build-linux_64_numpy_cap2.1numpy_min2.0numpy_target2.0python_min3.10source_hasheeda5829c77b8aa7be0a9013418019248453aeda33331b46899287d578effdf4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_cap2.1numpy_min2.0numpy_target2.0python_min3.10source_hasheeda5829c77b8aa7be0a9013418019248453aeda33331b46899287d578effdf4.yaml"
-description = "Build numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.1numpy_min2.0numpy_target2.0python_min3.10source_hasheeda5829c77b8aa7be0a9013418019248453aeda33331b46899287d578effdf4 directly (without setup scripts)"
-[tasks."inspect-linux_64_numpy_cap2.1numpy_min2.0numpy_target2.0python_min3.10source_hasheeda5829c77b8aa7be0a9013418019248453aeda33331b46899287d578effdf4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_numpy_cap2.1numpy_min2.0numpy_target2.0python_min3.10source_hasheeda5829c77b8aa7be0a9013418019248453aeda33331b46899287d578effdf4.yaml"
-description = "List contents of numpy-typing-compat-feedstock packages built for variant linux_64_numpy_cap2.1numpy_min2.0numpy_target2.0python_min3.10source_hasheeda5829c77b8aa7be0a9013418019248453aeda33331b46899287d578effdf4"
-[tasks."build-linux_64_numpy_cap2.2numpy_min2.1numpy_target2.1python_min3.10source_hashffe2859c5c8ad0f2d6e7e6ac14f03ef4eb2c1d77372fae3a6992b7606b6fdcc6"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_cap2.2numpy_min2.1numpy_target2.1python_min3.10source_hashffe2859c5c8ad0f2d6e7e6ac14f03ef4eb2c1d77372fae3a6992b7606b6fdcc6.yaml"
-description = "Build numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.2numpy_min2.1numpy_target2.1python_min3.10source_hashffe2859c5c8ad0f2d6e7e6ac14f03ef4eb2c1d77372fae3a6992b7606b6fdcc6 directly (without setup scripts)"
-[tasks."inspect-linux_64_numpy_cap2.2numpy_min2.1numpy_target2.1python_min3.10source_hashffe2859c5c8ad0f2d6e7e6ac14f03ef4eb2c1d77372fae3a6992b7606b6fdcc6"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_numpy_cap2.2numpy_min2.1numpy_target2.1python_min3.10source_hashffe2859c5c8ad0f2d6e7e6ac14f03ef4eb2c1d77372fae3a6992b7606b6fdcc6.yaml"
-description = "List contents of numpy-typing-compat-feedstock packages built for variant linux_64_numpy_cap2.2numpy_min2.1numpy_target2.1python_min3.10source_hashffe2859c5c8ad0f2d6e7e6ac14f03ef4eb2c1d77372fae3a6992b7606b6fdcc6"
-[tasks."build-linux_64_numpy_cap2.3numpy_min2.2numpy_target2.2python_min3.10source_hash0e9818063b3a694e72f872d31af6c180a73bcbfb4efdaf927e3f6b74e09b1701"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_cap2.3numpy_min2.2numpy_target2.2python_min3.10source_hash0e9818063b3a694e72f872d31af6c180a73bcbfb4efdaf927e3f6b74e09b1701.yaml"
-description = "Build numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.3numpy_min2.2numpy_target2.2python_min3.10source_hash0e9818063b3a694e72f872d31af6c180a73bcbfb4efdaf927e3f6b74e09b1701 directly (without setup scripts)"
-[tasks."inspect-linux_64_numpy_cap2.3numpy_min2.2numpy_target2.2python_min3.10source_hash0e9818063b3a694e72f872d31af6c180a73bcbfb4efdaf927e3f6b74e09b1701"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_numpy_cap2.3numpy_min2.2numpy_target2.2python_min3.10source_hash0e9818063b3a694e72f872d31af6c180a73bcbfb4efdaf927e3f6b74e09b1701.yaml"
-description = "List contents of numpy-typing-compat-feedstock packages built for variant linux_64_numpy_cap2.3numpy_min2.2numpy_target2.2python_min3.10source_hash0e9818063b3a694e72f872d31af6c180a73bcbfb4efdaf927e3f6b74e09b1701"
-[tasks."build-linux_64_numpy_cap2.4numpy_min2.3numpy_target2.3python_min3.11source_hashf06c8aaca9fa6a9047a7aba5474a7e33870b954544ff276de000dad68c640fbf"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_cap2.4numpy_min2.3numpy_target2.3python_min3.11source_hashf06c8aaca9fa6a9047a7aba5474a7e33870b954544ff276de000dad68c640fbf.yaml"
-description = "Build numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.4numpy_min2.3numpy_target2.3python_min3.11source_hashf06c8aaca9fa6a9047a7aba5474a7e33870b954544ff276de000dad68c640fbf directly (without setup scripts)"
-[tasks."inspect-linux_64_numpy_cap2.4numpy_min2.3numpy_target2.3python_min3.11source_hashf06c8aaca9fa6a9047a7aba5474a7e33870b954544ff276de000dad68c640fbf"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_numpy_cap2.4numpy_min2.3numpy_target2.3python_min3.11source_hashf06c8aaca9fa6a9047a7aba5474a7e33870b954544ff276de000dad68c640fbf.yaml"
-description = "List contents of numpy-typing-compat-feedstock packages built for variant linux_64_numpy_cap2.4numpy_min2.3numpy_target2.3python_min3.11source_hashf06c8aaca9fa6a9047a7aba5474a7e33870b954544ff276de000dad68c640fbf"
-[tasks."build-linux_64_numpy_cap2.5numpy_min2.4numpy_target2.4python_min3.11source_hashe4eb661f312a7ad5805677967d5879e04fd7b97627fe910121ce7b1f43aa748c"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_cap2.5numpy_min2.4numpy_target2.4python_min3.11source_hashe4eb661f312a7ad5805677967d5879e04fd7b97627fe910121ce7b1f43aa748c.yaml"
-description = "Build numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.5numpy_min2.4numpy_target2.4python_min3.11source_hashe4eb661f312a7ad5805677967d5879e04fd7b97627fe910121ce7b1f43aa748c directly (without setup scripts)"
-[tasks."inspect-linux_64_numpy_cap2.5numpy_min2.4numpy_target2.4python_min3.11source_hashe4eb661f312a7ad5805677967d5879e04fd7b97627fe910121ce7b1f43aa748c"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_numpy_cap2.5numpy_min2.4numpy_target2.4python_min3.11source_hashe4eb661f312a7ad5805677967d5879e04fd7b97627fe910121ce7b1f43aa748c.yaml"
-description = "List contents of numpy-typing-compat-feedstock packages built for variant linux_64_numpy_cap2.5numpy_min2.4numpy_target2.4python_min3.11source_hashe4eb661f312a7ad5805677967d5879e04fd7b97627fe910121ce7b1f43aa748c"
-[tasks."build-linux_64_numpy_cap2.6numpy_min2.5numpy_target2.5python_min3.12source_hash1885a678e9a24564839ed5d1711c0031735fb7de7f0b5ed88d550e5d45a8d4f9"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_cap2.6numpy_min2.5numpy_target2.5python_min3.12source_hash1885a678e9a24564839ed5d1711c0031735fb7de7f0b5ed88d550e5d45a8d4f9.yaml"
-description = "Build numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.6numpy_min2.5numpy_target2.5python_min3.12source_hash1885a678e9a24564839ed5d1711c0031735fb7de7f0b5ed88d550e5d45a8d4f9 directly (without setup scripts)"
-[tasks."inspect-linux_64_numpy_cap2.6numpy_min2.5numpy_target2.5python_min3.12source_hash1885a678e9a24564839ed5d1711c0031735fb7de7f0b5ed88d550e5d45a8d4f9"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_numpy_cap2.6numpy_min2.5numpy_target2.5python_min3.12source_hash1885a678e9a24564839ed5d1711c0031735fb7de7f0b5ed88d550e5d45a8d4f9.yaml"
-description = "List contents of numpy-typing-compat-feedstock packages built for variant linux_64_numpy_cap2.6numpy_min2.5numpy_target2.5python_min3.12source_hash1885a678e9a24564839ed5d1711c0031735fb7de7f0b5ed88d550e5d45a8d4f9"
-
-[feature.smithy.dependencies]
-conda-smithy = "*"
-[feature.smithy.tasks.build-locally]
-cmd = "python ./build-locally.py"
+[tasks.build-locally]
+cmd = "pixi exec --force-reinstall --list='^python$' python ./build-locally.py"
 description = "Build packages locally using the same setup scripts used in conda-forge's CI"
-[feature.smithy.tasks.smithy]
-cmd = "conda-smithy"
+[tasks.smithy]
+cmd = "pixi exec --force-reinstall --list='^conda-smithy$' conda-smithy"
 description = "Run conda-smithy. Pass necessary arguments."
-[feature.smithy.tasks.rerender]
-cmd = "conda-smithy rerender"
+[tasks.rerender]
+cmd = "pixi exec --force-reinstall --list='^conda-smithy$' conda-smithy rerender"
 description = "Rerender the feedstock."
-[feature.smithy.tasks.lint]
-cmd = "conda-smithy lint --conda-forge recipe"
+
+[tasks.lint]
+cmd = "pixi exec --list='^conda-smithy$' conda-smithy lint --conda-forge recipe"
 description = "Lint the feedstock recipe"
 
-[environments]
-smithy = ["smithy"]
+[feature.build.dependencies]
+conda-build = ">=26.3"
+conda-forge-ci-setup = "4.*"
+python = "3.14.*"
+rattler-build = "*"
 
-# This is a copy of default, to be enabled by build_steps.sh during Docker builds
-# __PLATFORM_SPECIFIC_ENV__ = []
+[feature.build.tasks.inspect-all]
+cmd = "inspect_artifacts --all-packages"
+description = "List contents of all packages found in rattler-build build directory."
+[feature.build.tasks.build]
+cmd = "rattler-build build --recipe recipe"
+description = "Build numpy-typing-compat-feedstock directly (without setup scripts), no particular variant specified"
+[feature.build.tasks."build-linux_64_numpy_cap2.1.0a0numpy_min2.0numpy_target2.0python_min3.10source_hash79ebeaee73abaf2c90f37636ea9fc5e22e9381b962543c1ad4121d0197ca62b6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_cap2.1.0a0numpy_min2.0numpy_target2.0python_min3.10source_hash79ebeaee73abaf2c90f37636ea9fc5e22e9381b962543c1ad4121d0197ca62b6.yaml "
+description = "Build numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.1.0a0numpy_min2.0numpy_target2.0python_min3.10source_hash79ebeaee73abaf2c90f37636ea9fc5e22e9381b962543c1ad4121d0197ca62b6 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_numpy_cap2.1.0a0numpy_min2.0numpy_target2.0python_min3.10source_hash79ebeaee73abaf2c90f37636ea9fc5e22e9381b962543c1ad4121d0197ca62b6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_numpy_cap2.1.0a0numpy_min2.0numpy_target2.0python_min3.10source_hash79ebeaee73abaf2c90f37636ea9fc5e22e9381b962543c1ad4121d0197ca62b6.yaml "
+description = "Debug numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.1.0a0numpy_min2.0numpy_target2.0python_min3.10source_hash79ebeaee73abaf2c90f37636ea9fc5e22e9381b962543c1ad4121d0197ca62b6 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_numpy_cap2.1.0a0numpy_min2.0numpy_target2.0python_min3.10source_hash79ebeaee73abaf2c90f37636ea9fc5e22e9381b962543c1ad4121d0197ca62b6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_numpy_cap2.1.0a0numpy_min2.0numpy_target2.0python_min3.10source_hash79ebeaee73abaf2c90f37636ea9fc5e22e9381b962543c1ad4121d0197ca62b6.yaml"
+description = "List contents of numpy-typing-compat-feedstock packages built for variant linux_64_numpy_cap2.1.0a0numpy_min2.0numpy_target2.0python_min3.10source_hash79ebeaee73abaf2c90f37636ea9fc5e22e9381b962543c1ad4121d0197ca62b6"
+[feature.build.tasks."build-linux_64_numpy_cap2.2.0a0numpy_min2.1numpy_target2.1python_min3.10source_hash58ebc696b618a965ce514254136987964f5ef0cca2e296c264c2f4bebddf4b18"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_cap2.2.0a0numpy_min2.1numpy_target2.1python_min3.10source_hash58ebc696b618a965ce514254136987964f5ef0cca2e296c264c2f4bebddf4b18.yaml "
+description = "Build numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.2.0a0numpy_min2.1numpy_target2.1python_min3.10source_hash58ebc696b618a965ce514254136987964f5ef0cca2e296c264c2f4bebddf4b18 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_numpy_cap2.2.0a0numpy_min2.1numpy_target2.1python_min3.10source_hash58ebc696b618a965ce514254136987964f5ef0cca2e296c264c2f4bebddf4b18"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_numpy_cap2.2.0a0numpy_min2.1numpy_target2.1python_min3.10source_hash58ebc696b618a965ce514254136987964f5ef0cca2e296c264c2f4bebddf4b18.yaml "
+description = "Debug numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.2.0a0numpy_min2.1numpy_target2.1python_min3.10source_hash58ebc696b618a965ce514254136987964f5ef0cca2e296c264c2f4bebddf4b18 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_numpy_cap2.2.0a0numpy_min2.1numpy_target2.1python_min3.10source_hash58ebc696b618a965ce514254136987964f5ef0cca2e296c264c2f4bebddf4b18"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_numpy_cap2.2.0a0numpy_min2.1numpy_target2.1python_min3.10source_hash58ebc696b618a965ce514254136987964f5ef0cca2e296c264c2f4bebddf4b18.yaml"
+description = "List contents of numpy-typing-compat-feedstock packages built for variant linux_64_numpy_cap2.2.0a0numpy_min2.1numpy_target2.1python_min3.10source_hash58ebc696b618a965ce514254136987964f5ef0cca2e296c264c2f4bebddf4b18"
+[feature.build.tasks."build-linux_64_numpy_cap2.3.0a0numpy_min2.2numpy_target2.2python_min3.10source_hashea19765343ae5c54cff6386d3ca2b200701ac631f3276fc2ec953396e2195ef7"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_cap2.3.0a0numpy_min2.2numpy_target2.2python_min3.10source_hashea19765343ae5c54cff6386d3ca2b200701ac631f3276fc2ec953396e2195ef7.yaml "
+description = "Build numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.3.0a0numpy_min2.2numpy_target2.2python_min3.10source_hashea19765343ae5c54cff6386d3ca2b200701ac631f3276fc2ec953396e2195ef7 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_numpy_cap2.3.0a0numpy_min2.2numpy_target2.2python_min3.10source_hashea19765343ae5c54cff6386d3ca2b200701ac631f3276fc2ec953396e2195ef7"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_numpy_cap2.3.0a0numpy_min2.2numpy_target2.2python_min3.10source_hashea19765343ae5c54cff6386d3ca2b200701ac631f3276fc2ec953396e2195ef7.yaml "
+description = "Debug numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.3.0a0numpy_min2.2numpy_target2.2python_min3.10source_hashea19765343ae5c54cff6386d3ca2b200701ac631f3276fc2ec953396e2195ef7 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_numpy_cap2.3.0a0numpy_min2.2numpy_target2.2python_min3.10source_hashea19765343ae5c54cff6386d3ca2b200701ac631f3276fc2ec953396e2195ef7"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_numpy_cap2.3.0a0numpy_min2.2numpy_target2.2python_min3.10source_hashea19765343ae5c54cff6386d3ca2b200701ac631f3276fc2ec953396e2195ef7.yaml"
+description = "List contents of numpy-typing-compat-feedstock packages built for variant linux_64_numpy_cap2.3.0a0numpy_min2.2numpy_target2.2python_min3.10source_hashea19765343ae5c54cff6386d3ca2b200701ac631f3276fc2ec953396e2195ef7"
+[feature.build.tasks."build-linux_64_numpy_cap2.4.0a0numpy_min2.3numpy_target2.3python_min3.11source_hash86d9f9407ab49cd0ff0b38045b7db4ffdbd5581394679a7c0f7fd68430943008"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_cap2.4.0a0numpy_min2.3numpy_target2.3python_min3.11source_hash86d9f9407ab49cd0ff0b38045b7db4ffdbd5581394679a7c0f7fd68430943008.yaml "
+description = "Build numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.4.0a0numpy_min2.3numpy_target2.3python_min3.11source_hash86d9f9407ab49cd0ff0b38045b7db4ffdbd5581394679a7c0f7fd68430943008 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_numpy_cap2.4.0a0numpy_min2.3numpy_target2.3python_min3.11source_hash86d9f9407ab49cd0ff0b38045b7db4ffdbd5581394679a7c0f7fd68430943008"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_numpy_cap2.4.0a0numpy_min2.3numpy_target2.3python_min3.11source_hash86d9f9407ab49cd0ff0b38045b7db4ffdbd5581394679a7c0f7fd68430943008.yaml "
+description = "Debug numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.4.0a0numpy_min2.3numpy_target2.3python_min3.11source_hash86d9f9407ab49cd0ff0b38045b7db4ffdbd5581394679a7c0f7fd68430943008 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_numpy_cap2.4.0a0numpy_min2.3numpy_target2.3python_min3.11source_hash86d9f9407ab49cd0ff0b38045b7db4ffdbd5581394679a7c0f7fd68430943008"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_numpy_cap2.4.0a0numpy_min2.3numpy_target2.3python_min3.11source_hash86d9f9407ab49cd0ff0b38045b7db4ffdbd5581394679a7c0f7fd68430943008.yaml"
+description = "List contents of numpy-typing-compat-feedstock packages built for variant linux_64_numpy_cap2.4.0a0numpy_min2.3numpy_target2.3python_min3.11source_hash86d9f9407ab49cd0ff0b38045b7db4ffdbd5581394679a7c0f7fd68430943008"
+[feature.build.tasks."build-linux_64_numpy_cap2.5.0a0numpy_min2.4numpy_target2.4python_min3.11source_hash55a87785195a7ad0a1de6d2fa29c2795c42a6fbcd2237457ed3dac0827d4c744"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_cap2.5.0a0numpy_min2.4numpy_target2.4python_min3.11source_hash55a87785195a7ad0a1de6d2fa29c2795c42a6fbcd2237457ed3dac0827d4c744.yaml "
+description = "Build numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.5.0a0numpy_min2.4numpy_target2.4python_min3.11source_hash55a87785195a7ad0a1de6d2fa29c2795c42a6fbcd2237457ed3dac0827d4c744 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_numpy_cap2.5.0a0numpy_min2.4numpy_target2.4python_min3.11source_hash55a87785195a7ad0a1de6d2fa29c2795c42a6fbcd2237457ed3dac0827d4c744"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_numpy_cap2.5.0a0numpy_min2.4numpy_target2.4python_min3.11source_hash55a87785195a7ad0a1de6d2fa29c2795c42a6fbcd2237457ed3dac0827d4c744.yaml "
+description = "Debug numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.5.0a0numpy_min2.4numpy_target2.4python_min3.11source_hash55a87785195a7ad0a1de6d2fa29c2795c42a6fbcd2237457ed3dac0827d4c744 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_numpy_cap2.5.0a0numpy_min2.4numpy_target2.4python_min3.11source_hash55a87785195a7ad0a1de6d2fa29c2795c42a6fbcd2237457ed3dac0827d4c744"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_numpy_cap2.5.0a0numpy_min2.4numpy_target2.4python_min3.11source_hash55a87785195a7ad0a1de6d2fa29c2795c42a6fbcd2237457ed3dac0827d4c744.yaml"
+description = "List contents of numpy-typing-compat-feedstock packages built for variant linux_64_numpy_cap2.5.0a0numpy_min2.4numpy_target2.4python_min3.11source_hash55a87785195a7ad0a1de6d2fa29c2795c42a6fbcd2237457ed3dac0827d4c744"
+[feature.build.tasks."build-linux_64_numpy_cap2.6.0a0numpy_min2.5numpy_target2.5python_min3.12source_hashf9d55e8a49c379beed886cd653300a140bd6f65d536ef2d72faba24fdaa6c966"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_cap2.6.0a0numpy_min2.5numpy_target2.5python_min3.12source_hashf9d55e8a49c379beed886cd653300a140bd6f65d536ef2d72faba24fdaa6c966.yaml "
+description = "Build numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.6.0a0numpy_min2.5numpy_target2.5python_min3.12source_hashf9d55e8a49c379beed886cd653300a140bd6f65d536ef2d72faba24fdaa6c966 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_numpy_cap2.6.0a0numpy_min2.5numpy_target2.5python_min3.12source_hashf9d55e8a49c379beed886cd653300a140bd6f65d536ef2d72faba24fdaa6c966"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_numpy_cap2.6.0a0numpy_min2.5numpy_target2.5python_min3.12source_hashf9d55e8a49c379beed886cd653300a140bd6f65d536ef2d72faba24fdaa6c966.yaml "
+description = "Debug numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.6.0a0numpy_min2.5numpy_target2.5python_min3.12source_hashf9d55e8a49c379beed886cd653300a140bd6f65d536ef2d72faba24fdaa6c966 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_numpy_cap2.6.0a0numpy_min2.5numpy_target2.5python_min3.12source_hashf9d55e8a49c379beed886cd653300a140bd6f65d536ef2d72faba24fdaa6c966"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_numpy_cap2.6.0a0numpy_min2.5numpy_target2.5python_min3.12source_hashf9d55e8a49c379beed886cd653300a140bd6f65d536ef2d72faba24fdaa6c966.yaml"
+description = "List contents of numpy-typing-compat-feedstock packages built for variant linux_64_numpy_cap2.6.0a0numpy_min2.5numpy_target2.5python_min3.12source_hashf9d55e8a49c379beed886cd653300a140bd6f65d536ef2d72faba24fdaa6c966"
+[feature.build.tasks."build-linux_64_numpy_cap2.7.0a0numpy_min2.6.0rc1numpy_target2.6python_min3.12source_hash15754316c586ff6679d02f0ce9e2463aa6abcf5f9882084a8fe20d5b2f5ca6ce"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_cap2.7.0a0numpy_min2.6.0rc1numpy_target2.6python_min3.12source_hash15754316c586ff6679d02f0ce9e2463aa6abcf5f9882084a8fe20d5b2f5ca6ce.yaml "
+description = "Build numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.7.0a0numpy_min2.6.0rc1numpy_target2.6python_min3.12source_hash15754316c586ff6679d02f0ce9e2463aa6abcf5f9882084a8fe20d5b2f5ca6ce directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_numpy_cap2.7.0a0numpy_min2.6.0rc1numpy_target2.6python_min3.12source_hash15754316c586ff6679d02f0ce9e2463aa6abcf5f9882084a8fe20d5b2f5ca6ce"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_numpy_cap2.7.0a0numpy_min2.6.0rc1numpy_target2.6python_min3.12source_hash15754316c586ff6679d02f0ce9e2463aa6abcf5f9882084a8fe20d5b2f5ca6ce.yaml "
+description = "Debug numpy-typing-compat-feedstock with variant linux_64_numpy_cap2.7.0a0numpy_min2.6.0rc1numpy_target2.6python_min3.12source_hash15754316c586ff6679d02f0ce9e2463aa6abcf5f9882084a8fe20d5b2f5ca6ce directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_numpy_cap2.7.0a0numpy_min2.6.0rc1numpy_target2.6python_min3.12source_hash15754316c586ff6679d02f0ce9e2463aa6abcf5f9882084a8fe20d5b2f5ca6ce"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_numpy_cap2.7.0a0numpy_min2.6.0rc1numpy_target2.6python_min3.12source_hash15754316c586ff6679d02f0ce9e2463aa6abcf5f9882084a8fe20d5b2f5ca6ce.yaml"
+description = "List contents of numpy-typing-compat-feedstock packages built for variant linux_64_numpy_cap2.7.0a0numpy_min2.6.0rc1numpy_target2.6python_min3.12source_hash15754316c586ff6679d02f0ce9e2463aa6abcf5f9882084a8fe20d5b2f5ca6ce"
+
+[environments]
+build = ["build"]
+# This is a copy of 'build', to be enabled by build_steps.sh during Docker builds
+# __PLATFORM_SPECIFIC_ENV__ = ["build"]

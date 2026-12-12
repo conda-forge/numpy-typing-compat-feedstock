@@ -1,10 +1,10 @@
 context:
-  numpy_typing_compat_version: 20260602
+  numpy_typing_compat_version: 20261209
   pkg_version: ${{ numpy_typing_compat_version }}.${{ numpy_target }}
 
 package:
   name: numpy-typing-compat
-  # e.g. '20260602.2.1' for numpy >=2.1,<2.2
+  # e.g. '20261209.2.1' for numpy >=2.1,<2.2
   version: ${{ pkg_version }}
 
 source:
@@ -13,7 +13,7 @@ source:
 
 build:
   script: ${{ PYTHON }} -m pip install .
-  number: 1
+  number: 0
   noarch: python
 
 requirements:
@@ -30,7 +30,9 @@ tests:
       imports:
         - numpy_typing_compat
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   homepage: https://github.com/jorenham/numpy-typing-compat
