@@ -1,19 +1,21 @@
+DOCKER_PLATFORM:
+- linux/amd64
 channel_sources:
-- conda-forge
+- conda-forge,conda-forge/label/numpy_rc
 channel_targets:
 - conda-forge main
 docker_image:
-- quay.io/condaforge/linux-anvil-x86_64:alma9
+- quay.io/condaforge/linux-anvil-x86_64:alma10
 numpy_cap:
-- '2.4'
+- '2.5'
 numpy_min:
-- '2.3'
+- '2.4'
 numpy_target:
-- '2.3'
+- '2.4'
 python_min:
 - '3.11'
 source_hash:
-- f06c8aaca9fa6a9047a7aba5474a7e33870b954544ff276de000dad68c640fbf
+- 55a87785195a7ad0a1de6d2fa29c2795c42a6fbcd2237457ed3dac0827d4c744
 zip_keys:
 - - numpy_target
   - numpy_min
