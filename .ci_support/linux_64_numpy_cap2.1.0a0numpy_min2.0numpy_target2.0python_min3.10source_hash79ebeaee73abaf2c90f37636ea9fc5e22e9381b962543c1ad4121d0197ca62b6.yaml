@@ -7,15 +7,15 @@ channel_targets:
 docker_image:
 - quay.io/condaforge/linux-anvil-x86_64:alma10
 numpy_cap:
-- '2.6'
+- 2.1.0a0
 numpy_min:
-- '2.5'
+- '2.0'
 numpy_target:
-- '2.5'
+- '2.0'
 python_min:
-- '3.12'
+- '3.10'
 source_hash:
-- f9d55e8a49c379beed886cd653300a140bd6f65d536ef2d72faba24fdaa6c966
+- 79ebeaee73abaf2c90f37636ea9fc5e22e9381b962543c1ad4121d0197ca62b6
 zip_keys:
 - - numpy_target
   - numpy_min

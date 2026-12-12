@@ -22,7 +22,7 @@ jobs:
       max-parallel: 50
       matrix:
         include:
-          - CONFIG: linux_64_numpy_cap2.1numpy_min2.0numpy_target2.0python_min3.10source_hash79ebeaee73abaf2c90f37636ea9fc5e22e9381b962543c1ad4121d0197ca62b6
+          - CONFIG: linux_64_numpy_cap2.1.0a0numpy_min2.0numpy_target2.0python_min3.10source_hash79ebeaee73abaf2c90f37636ea9fc5e22e9381b962543c1ad4121d0197ca62b6
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -34,7 +34,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_numpy_cap2.2numpy_min2.1numpy_target2.1python_min3.10source_hash58ebc696b618a965ce514254136987964f5ef0cca2e296c264c2f4bebddf4b18
+          - CONFIG: linux_64_numpy_cap2.2.0a0numpy_min2.1numpy_target2.1python_min3.10source_hash58ebc696b618a965ce514254136987964f5ef0cca2e296c264c2f4bebddf4b18
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -46,7 +46,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_numpy_cap2.3numpy_min2.2numpy_target2.2python_min3.10source_hashea19765343ae5c54cff6386d3ca2b200701ac631f3276fc2ec953396e2195ef7
+          - CONFIG: linux_64_numpy_cap2.3.0a0numpy_min2.2numpy_target2.2python_min3.10source_hashea19765343ae5c54cff6386d3ca2b200701ac631f3276fc2ec953396e2195ef7
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -58,7 +58,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_numpy_cap2.4numpy_min2.3numpy_target2.3python_min3.11source_hash86d9f9407ab49cd0ff0b38045b7db4ffdbd5581394679a7c0f7fd68430943008
+          - CONFIG: linux_64_numpy_cap2.4.0a0numpy_min2.3numpy_target2.3python_min3.11source_hash86d9f9407ab49cd0ff0b38045b7db4ffdbd5581394679a7c0f7fd68430943008
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -70,7 +70,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_numpy_cap2.5numpy_min2.4numpy_target2.4python_min3.11source_hash55a87785195a7ad0a1de6d2fa29c2795c42a6fbcd2237457ed3dac0827d4c744
+          - CONFIG: linux_64_numpy_cap2.5.0a0numpy_min2.4numpy_target2.4python_min3.11source_hash55a87785195a7ad0a1de6d2fa29c2795c42a6fbcd2237457ed3dac0827d4c744
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -82,7 +82,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_numpy_cap2.6numpy_min2.5numpy_target2.5python_min3.12source_hashf9d55e8a49c379beed886cd653300a140bd6f65d536ef2d72faba24fdaa6c966
+          - CONFIG: linux_64_numpy_cap2.6.0a0numpy_min2.5numpy_target2.5python_min3.12source_hashf9d55e8a49c379beed886cd653300a140bd6f65d536ef2d72faba24fdaa6c966
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
@@ -94,7 +94,7 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_numpy_cap2.7numpy_min2.6.0rc1numpy_target2.6python_min3.12source_hash15754316c586ff6679d02f0ce9e2463aa6abcf5f9882084a8fe20d5b2f5ca6ce
+          - CONFIG: linux_64_numpy_cap2.7.0a0numpy_min2.6.0rc1numpy_target2.6python_min3.12source_hash15754316c586ff6679d02f0ce9e2463aa6abcf5f9882084a8fe20d5b2f5ca6ce
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
